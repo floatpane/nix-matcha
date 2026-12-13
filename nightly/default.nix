@@ -3,19 +3,19 @@ let
   sources = {
     x86_64-darwin = {
       url = "https://github.com/floatpane/matcha/releases/download/nightlyv0/matcha_nightly_darwin_amd64.tar.gz";
-      hash = "sha256-EZG76GHw3H4BL194akeXVXHbeOcg1wAB5o95ZhJoTGU=";
+      hash = "sha256-AuURB/Klq51aeIyBo2AoHYNamcVOSfFLkueFecYjHUo=";
     };
     aarch64-darwin = {
       url = "https://github.com/floatpane/matcha/releases/download/nightlyv0/matcha_nightly_darwin_arm64.tar.gz";
-      hash = "sha256-oWOwO1JwovHErebLuAkdR6vsYR20vvnRrJmF3jlhZpA=";
+      hash = "sha256-XmnxemSZkRkD6yayzS+9YH8GK8lq+LcYmFr6CfrjgJ4=";
     };
     x86_64-linux = {
       url = "https://github.com/floatpane/matcha/releases/download/nightlyv0/matcha_nightly_linux_amd64.tar.gz";
-      hash = "sha256-5zLw6adyFKNsPePpJIW+Kyl6NH+f3P4Ap+LENBof8QQ=";
+      hash = "sha256-8HMGEOyothlba6WKUzktdpO0nHG7x0cL8hUxJD7vO5g=";
     };
     aarch64-linux = {
       url = "https://github.com/floatpane/matcha/releases/download/nightlyv0/matcha_nightly_linux_arm64.tar.gz";
-      hash = "sha256-zksu/kTd4qcOwSEUqWCC76xBxoqILWFBae/GthmEJxw=";
+      hash = "sha256-YpZq9mrRH2ypXfd7tKummWdJ6R46MqZoZ/BbfRChz1Y=";
     };
   };
   src = sources.${stdenvNoCC.hostPlatform.system}
@@ -23,7 +23,7 @@ let
 in
 stdenvNoCC.mkDerivation {
   pname = "matcha-nightly";
-  version = "nightly-142f749";
+  version = "nightly-ec8397e";
   src = fetchurl src;
   sourceRoot = ".";
   installPhase = ''
