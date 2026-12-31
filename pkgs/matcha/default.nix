@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "0i92v3fdx070fv5y8sva5wyxphkpvlkcald7p8ipsr7ybsj8vzga";
-    aarch64-linux = "09xmj10clvkx18azq1z1fq1x358pi5ni6aj4ihqyj6zd0rbq53h8";
-    x86_64-darwin = "07djf963nvgvr7wimasflgq73vjn0vhw21qk183sil278yd3fv72";
-    aarch64-darwin = "08y65f8x9wp9l4jbnb1b184yig7c0ldbaizfa8rq1sw6v8byyjnb";
+    x86_64-linux = "0655lqd0ks6q3q9mgdb5ng8qp6i421p5kq2wrq5lqijcgh1clr80";
+    aarch64-linux = "0gj14n08k40b9928nlv8aw1ay3895wdspqm7m84k945liw13j9w3";
+    x86_64-darwin = "1vjjrasw58dkvpxjggx87zki8vrx1jfmy42pidg1any2d8whgkqv";
+    aarch64-darwin = "0qm0bhhfghjhdl8k42k06ylcfyf7q0lm3w9xvm88pxfnw31sqdxp";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/floatpane/matcha/releases/download/v1.9.1/matcha_1.9.1_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/floatpane/matcha/releases/download/v1.9.1/matcha_1.9.1_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/floatpane/matcha/releases/download/v1.9.1/matcha_1.9.1_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/floatpane/matcha/releases/download/v1.9.1/matcha_1.9.1_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "matcha";
-  version = "1.9.0";
+  version = "1.9.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
